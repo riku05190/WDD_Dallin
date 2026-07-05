@@ -1,0 +1,97 @@
+/* Portfolio Page Styles */
+
+/* Header Active Link */
+header nav a.active {
+    text-decoration: underline;
+}
+
+/* Portfolio Hero Section */
+.portfolio-hero {
+    background: #007bff;
+    color: #fff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.portfolio-hero h2 {
+    font-size: 48px;
+    margin: 0 0 10px;
+}
+
+.portfolio-hero p {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Projects Section */
+.projects .container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 80px 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.project-card .icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    font-size: 24px;
+    margin: 0 0 15px;
+}
+
+.project-card p {
+    flex-grow: 1;
+    margin: 0 0 20px;
+}
+
+.tags {
+    margin-bottom: 20px;
+}
+
+.tags span {
+    background: #eee;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Internship Preparation Section */
+.internship-prep {
+    background: #f9f9f9;
+    padding: 40px 0;
+}
+
+.internship-prep .container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.internship-prep .icon {
+    font-size: 48px;
+}
+
+.internship-text h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+
+.internship-text p {
+    margin: 0;
+}
